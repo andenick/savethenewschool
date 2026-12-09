@@ -9,8 +9,9 @@
   --accent-ink: #ffffff;
   --rule: #cccccc;
   --visited: #6b1d5c;
-  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
-  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  --display: "Arial Black", "Arial Bold", Arial, "Helvetica Neue", Helvetica, sans-serif;
+  --sans: Arial, "Helvetica Neue", Helvetica, sans-serif;
   --measure: 68ch;
 }
 
@@ -23,7 +24,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font: 19px/1.62 var(--serif);
+  font: 18px/1.6 var(--serif);
   overflow-wrap: break-word;
 }
 
@@ -46,11 +47,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
 
 /* Masthead and navigation */
 .masthead { background: var(--red); color: var(--accent-ink); padding: 30px 0 26px; }
-.brand { margin: 0; font: 700 clamp(2.3rem, 7.4vw, 4.8rem)/1 var(--serif); letter-spacing: -0.02em; }
+.brand { margin: 0; font: 900 clamp(2.2rem, 7vw, 4.6rem)/1 var(--display); letter-spacing: -0.03em; }
 .brand a, .brand a:visited { color: var(--accent-ink); text-decoration: none; }
 .brand a:hover { text-decoration: underline; text-decoration-thickness: 4px; color: var(--accent-ink); }
 .masthead a:focus-visible { outline-color: var(--accent-ink); }
-.tagline { margin: 12px 0 0; font: 700 1.25rem/1.35 var(--sans); color: #ffffff; max-width: 52ch; }
+.tagline { margin: 12px 0 0; font: 700 1.25rem/1.35 var(--sans); color: #ffffff; max-width: 70ch; }
 
 .nav { border-bottom: 4px solid var(--ink); background: var(--paper); }
 .nav .wrap { display: flex; flex-wrap: wrap; gap: 0 20px; }
@@ -223,3 +224,9 @@ footer a:focus-visible { outline-color: var(--paper); }
 .to-top { font: 15px/1.4 var(--sans); margin: 8px 0 28px; }
 .scroll-cue { font: 14px/1.4 var(--sans); margin: 8px 12px; }
 @media (min-width: 860px) { .scroll-cue { display: none; } }
+
+/* Home page: the opening lines read as one large statement */
+main > .lede:first-child { font-weight: 700; }
+main > .lede:first-child + p,
+main > .lede:first-child + p + p { font-size: clamp(1.3rem, 2.7vw, 1.65rem); line-height: 1.4; max-width: 40em; margin: 0 0 0.9em; }
+main > .lede:first-child + p + p { font-weight: 700; color: var(--accent); }
