@@ -7,13 +7,13 @@
     },
     {
       "path": "404.html",
-      "sha256": "2eaf8f819bb5a217e900a9ff350929f0b02d5f93fcf09487a803ed285fc0cc81",
-      "bytes": 2375
+      "sha256": "77a28852ca57fe58a889b3260df8fc2d61eb48edb17d78669ca61557ec7ac02c",
+      "bytes": 2452
     },
     {
       "path": "ask.html",
-      "sha256": "2e4ebad189daaea3c0e43604cad4bdb4cb12bd2a22dfa6c1633541b0b412b74e",
-      "bytes": 19869
+      "sha256": "f3a7820c3929581142dc08a2733ffa20751f5793790de84dfe6477ae14690ceb",
+      "bytes": 19946
     },
     {
       "path": "assets/chronology.js",
@@ -57,13 +57,13 @@
     },
     {
       "path": "board-deals.html",
-      "sha256": "b77eb7a1ba5f6ac458a35ae55e53fb3da29ed415a062b45220c7c722ef019d2a",
-      "bytes": 79112
+      "sha256": "22d47076e217f43e47afaaaea584cd7e8540ed11b066e314d1007d2fcd798f71",
+      "bytes": 79189
     },
     {
       "path": "chronology.html",
-      "sha256": "a4ec448cd83af4e5c88f30700a4b3d2e68257a3a1d5f23a55530cb96d9344e81",
-      "bytes": 119496
+      "sha256": "0a7190bc74bd918fad2614dc6feee9e6938ba5a9f407dc1f9ad320fd5a77f47c",
+      "bytes": 119593
     },
     {
       "path": "CNAME",
@@ -72,18 +72,18 @@
     },
     {
       "path": "history.html",
-      "sha256": "3b7b7ab1a63344aedac461160468427239ed251e96cb99defca1b761af4646f3",
-      "bytes": 38679
+      "sha256": "caf23dba942b84d0f12c9ae6cd1f129313e5d449db4b49e7cec11b6d8ee510b6",
+      "bytes": 38756
     },
     {
       "path": "index.html",
-      "sha256": "193f284122259a245b0e8d49570a31f8e10f776d7d77f1af46cef6dc7f39fa0a",
-      "bytes": 23315
+      "sha256": "39820616ccbd525aea52f4cfe0d398bb023b5c60d73fb2b63673cf7acff83d09",
+      "bytes": 23398
     },
     {
       "path": "money.html",
-      "sha256": "3bff7198d1ff57c4f94aef51663dca8ed47c3f37fba3966f922b022f89d78c1d",
-      "bytes": 39928
+      "sha256": "2bad91152597869d811ae1cc75b2119b495d50fcb7b77ab8fcae18e740ba1b9f",
+      "bytes": 40006
     },
     {
       "path": "old1/404.html",
@@ -149,6 +149,191 @@
       "path": "old1/sources.html",
       "sha256": "4ac2268418d56aa5369d62dc6075af5d7a4ec906df2c29d33c73b7a5b5f77e06",
       "bytes": 25453
+    },
+    {
+      "path": "old10/404.html",
+      "sha256": "fcbef24299648772da09b743c9596bdfb9f3df37495d92df01b045e16b2c194d",
+      "bytes": 2741
+    },
+    {
+      "path": "old10/ask.html",
+      "sha256": "1186aceedd501a9e92772fac2e18eaf2dcfa78fa11932ad5e1b9668f912d640f",
+      "bytes": 20229
+    },
+    {
+      "path": "old10/assets/chronology.js",
+      "sha256": "668bc99dbcd597d9e68463126a553ca1739dae2ea69bd9615c490a37f1fef4d2",
+      "bytes": 1322
+    },
+    {
+      "path": "old10/assets/data/long_term_debt.csv",
+      "sha256": "62cc35db83153236a58d7df01a4cbb63863126ecf964990d60635d96a4aabffd",
+      "bytes": 2412
+    },
+    {
+      "path": "old10/assets/fonts/archivo-latin.woff2",
+      "sha256": "348625dd0daa8d201553f12ad4de5de06e294c9da7c9526e5b0caaa16dc8c1aa",
+      "bytes": 85952
+    },
+    {
+      "path": "old10/assets/fonts/Archivo-OFL.txt",
+      "sha256": "108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b",
+      "bytes": 4388
+    },
+    {
+      "path": "old10/assets/portraits/kessler.jpg",
+      "sha256": "6f7eccc3d1e2d44bf231cb91f2d6e3e9f502a732a8258600f5471f666bb71ddc",
+      "bytes": 30926
+    },
+    {
+      "path": "old10/assets/portraits/pineda.jpg",
+      "sha256": "b00fcdc6a9addc87b8e4c64271aec22d5a4493fb4ee630f2b3b3df1d7f6e1a3e",
+      "bytes": 34199
+    },
+    {
+      "path": "old10/assets/portraits/towers.jpg",
+      "sha256": "82366a2e5934f5f69c21ce6b2d96c7288e47ce9d1c4f92ae8cf52907f60b49b0",
+      "bytes": 27008
+    },
+    {
+      "path": "old10/assets/site.css",
+      "sha256": "f03b59b8f97038f36a8bf2757cd6219e2582f50e046f89c2eb51185625111578",
+      "bytes": 14966
+    },
+    {
+      "path": "old10/board-deals.html",
+      "sha256": "86ba08079205c79936ea89061145b34353efd08a6d6977a1f1c366fe086b2d76",
+      "bytes": 79472
+    },
+    {
+      "path": "old10/chronology.html",
+      "sha256": "320a4117ec101ceffed167088a60eca5824ed5c62e0b6781419e1a9f1feaffb4",
+      "bytes": 119856
+    },
+    {
+      "path": "old10/history.html",
+      "sha256": "e3dd53463dfe13a724f3077c625a3422fd6b11ad364a2201f3300d20939e10ef",
+      "bytes": 39039
+    },
+    {
+      "path": "old10/index.html",
+      "sha256": "6a455da2f8a93d5fbc7ed71eae5929381f89f64b91eaab9bb142c38b0c1135c5",
+      "bytes": 23693
+    },
+    {
+      "path": "old10/money.html",
+      "sha256": "762a02c6f899c9e53cb813e72e18e5383682d734710bc7d86e294b2596403927",
+      "bytes": 40291
+    },
+    {
+      "path": "old10/one-university.html",
+      "sha256": "6b21d211e467b5e294b8551068e9dd4ee41fe361bd40543d3da4deb4d2bc7ffd",
+      "bytes": 11867
+    },
+    {
+      "path": "old10/parsonsred/404.html",
+      "sha256": "11967d8f44d1adaf0090549bc4299e8a073e580398153f3c410b211c012cfc7d",
+      "bytes": 2555
+    },
+    {
+      "path": "old10/parsonsred/ask.html",
+      "sha256": "fcc9a1091a8d6220fb6c8a3a643a91d958846b935fede270e0d2daea6de4c249",
+      "bytes": 20253
+    },
+    {
+      "path": "old10/parsonsred/assets/chronology.js",
+      "sha256": "668bc99dbcd597d9e68463126a553ca1739dae2ea69bd9615c490a37f1fef4d2",
+      "bytes": 1322
+    },
+    {
+      "path": "old10/parsonsred/assets/data/long_term_debt.csv",
+      "sha256": "62cc35db83153236a58d7df01a4cbb63863126ecf964990d60635d96a4aabffd",
+      "bytes": 2412
+    },
+    {
+      "path": "old10/parsonsred/assets/fonts/archivo-latin.woff2",
+      "sha256": "348625dd0daa8d201553f12ad4de5de06e294c9da7c9526e5b0caaa16dc8c1aa",
+      "bytes": 85952
+    },
+    {
+      "path": "old10/parsonsred/assets/fonts/Archivo-OFL.txt",
+      "sha256": "108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b",
+      "bytes": 4388
+    },
+    {
+      "path": "old10/parsonsred/assets/parsons-red.css",
+      "sha256": "2575be63d589be00a905027c509a172d3c19d2dcb3e19673b5760d0c4502aa28",
+      "bytes": 6421
+    },
+    {
+      "path": "old10/parsonsred/assets/portraits/kessler.jpg",
+      "sha256": "6f7eccc3d1e2d44bf231cb91f2d6e3e9f502a732a8258600f5471f666bb71ddc",
+      "bytes": 30926
+    },
+    {
+      "path": "old10/parsonsred/assets/portraits/pineda.jpg",
+      "sha256": "b00fcdc6a9addc87b8e4c64271aec22d5a4493fb4ee630f2b3b3df1d7f6e1a3e",
+      "bytes": 34199
+    },
+    {
+      "path": "old10/parsonsred/assets/portraits/towers.jpg",
+      "sha256": "82366a2e5934f5f69c21ce6b2d96c7288e47ce9d1c4f92ae8cf52907f60b49b0",
+      "bytes": 27008
+    },
+    {
+      "path": "old10/parsonsred/assets/site.css",
+      "sha256": "f03b59b8f97038f36a8bf2757cd6219e2582f50e046f89c2eb51185625111578",
+      "bytes": 14966
+    },
+    {
+      "path": "old10/parsonsred/board-deals.html",
+      "sha256": "ff9e9de5074371c4eca14e7c99ea7809c9d735a83fa2143fad3ac3761bcf6167",
+      "bytes": 80102
+    },
+    {
+      "path": "old10/parsonsred/chronology.html",
+      "sha256": "e4e6335428498c7d7000007a53ddc28d7697c66014cb757945838c0f3cd3f315",
+      "bytes": 119513
+    },
+    {
+      "path": "old10/parsonsred/history.html",
+      "sha256": "5f5be7784d9359318851356efabc0a0f371aacfbd20f8168c418518d9beaec0b",
+      "bytes": 38675
+    },
+    {
+      "path": "old10/parsonsred/index.html",
+      "sha256": "7da7797ceba31676e593392298601185ff09b939698b3a7e66f2c93dcb933406",
+      "bytes": 23372
+    },
+    {
+      "path": "old10/parsonsred/money.html",
+      "sha256": "1799489f20a6202db1bae0c4e2afca182389d754283d85a55c298486fe0f40c0",
+      "bytes": 40813
+    },
+    {
+      "path": "old10/parsonsred/one-university.html",
+      "sha256": "4c940f203d20b34a6b2a191b2363a8edb7ae08020c614fa81f92a5080f4c7838",
+      "bytes": 11400
+    },
+    {
+      "path": "old10/parsonsred/social-sciences.html",
+      "sha256": "96e63fa67659278cc3185e3ecba9abb59f61024eedf8289bb445f1afbda74348",
+      "bytes": 20099
+    },
+    {
+      "path": "old10/parsonsred/sources.html",
+      "sha256": "db1674561496ec3ad906c99e14419de7d737bb0caee187674773491ccb84fce6",
+      "bytes": 31304
+    },
+    {
+      "path": "old10/social-sciences.html",
+      "sha256": "a5ebe6c5d7e240d21ae6260c6932384400f6f0d0e7ff1a9fe57ac56d1e2c93c5",
+      "bytes": 20505
+    },
+    {
+      "path": "old10/sources.html",
+      "sha256": "adeeb37364aca7cbb573ebfaef8813ee95436492b9260f76fc48d29a1471672a",
+      "bytes": 31738
     },
     {
       "path": "old2/404.html",
@@ -792,17 +977,17 @@
     },
     {
       "path": "one-university.html",
-      "sha256": "0e9d39619109a237262712a9c5d9acbea4c38b743e892bda372a68e7324ed50b",
-      "bytes": 11504
+      "sha256": "c8a0aa104b20842aebd04ef6c2f87dafbaa6e5d6ff9323260c4b837fef17e13b",
+      "bytes": 11582
     },
     {
       "path": "parsonsred/404.html",
-      "sha256": "bafa5fcc710166efca311a59d5a234a19cb952545504786b8d92a227ff19e222",
-      "bytes": 2202
+      "sha256": "1124f3eec36204aa4adf1af6b07e6770f7257b3bf77c48c63bc53ee202f18c79",
+      "bytes": 2242
     },
     {
       "path": "parsonsred/ask.html",
-      "sha256": "23f0d8e58b12361f74789473ed0042b12c7eca76c8706f77aabe88406e51ce88",
+      "sha256": "45e40a576609cc7e05ea1571dd5816219f91412530b51ff0c7f482b4f960de18",
       "bytes": 19906
     },
     {
@@ -827,7 +1012,7 @@
     },
     {
       "path": "parsonsred/assets/parsons-red.css",
-      "sha256": "2575be63d589be00a905027c509a172d3c19d2dcb3e19673b5760d0c4502aa28",
+      "sha256": "33fb0d5fe19192e582d4afbd54a734288b80b99a5c5b2aecde4e455fd3517ac6",
       "bytes": 6421
     },
     {
@@ -852,42 +1037,42 @@
     },
     {
       "path": "parsonsred/board-deals.html",
-      "sha256": "62755589d37567cece64c609b176b2e8a9cd41138629b079bba7144c672e1bc9",
+      "sha256": "bc6a4b115b7ded88158a776d3bff7117431c4faa73827b25c50043f8981bc8ab",
       "bytes": 79755
     },
     {
       "path": "parsonsred/chronology.html",
-      "sha256": "c64a98ae29927e9999190b26cdae2bb9bbc667ec438e80bab5567bb638b6ed40",
+      "sha256": "96855adeb2bc696d1859656ead81f69b7353e86e30fc8a739917d766fdf4b3ba",
       "bytes": 119166
     },
     {
       "path": "parsonsred/history.html",
-      "sha256": "0a0c8a4a7bf23f2be60e06e3f9efb99727cf34b781ad0574beb177b524c55106",
+      "sha256": "88eb4284c50f7dd4acd8322aba97dbcfbc66871ff349d4f39d17d2515c656451",
       "bytes": 38328
     },
     {
       "path": "parsonsred/index.html",
-      "sha256": "027ba27162996740898e833a9e74abe35a077d57c50a047b8433afa8932e38c4",
+      "sha256": "7d5b7be5e41d958ad6f642b00ea137fd44e98a2a15e9fe4e881aaae6bbaea4f0",
       "bytes": 23025
     },
     {
       "path": "parsonsred/money.html",
-      "sha256": "0d31b6f2b79ab6dd2845a9108b0f5d88afcea255967f907713b086ce65287a68",
+      "sha256": "75c8d00379c3a645c42ec6c3a8f12fb26c8ca467a7da6e48347bc374502a083c",
       "bytes": 40466
     },
     {
       "path": "parsonsred/one-university.html",
-      "sha256": "dac99daa637ac3c765e7995b6956be3fddac761ea4cd3a2ceb65662f8339d336",
+      "sha256": "088dc99eeca02ae502f5a9d3fa82563abe515a57f35034502ab2c105a2e2390e",
       "bytes": 11053
     },
     {
       "path": "parsonsred/social-sciences.html",
-      "sha256": "c9aa06cf215a002a9b32c6d64958dd3fc6d0c5a224ab191a50e360589c80fe60",
+      "sha256": "9b183b39cf9326586d4cf212d2114d1705087558ef1eec4d2d6b2c9a50499c65",
       "bytes": 19752
     },
     {
       "path": "parsonsred/sources.html",
-      "sha256": "b16158d1331aba0331f15e90c8005fe29d6f1d88c59b1efd9bdc76c847780a06",
+      "sha256": "3edd892fc72da400d3a904891a6cb7539918d9fd3b559982f60a0e2d0bee2f65",
       "bytes": 30957
     },
     {
@@ -902,13 +1087,13 @@
     },
     {
       "path": "social-sciences.html",
-      "sha256": "417acfd68ec090e3b0b6c9f325df6ceb42331c5c69cb1fced07c8d7726ee7126",
-      "bytes": 20145
+      "sha256": "62905c297e0c8f8a90593337f5eb16692226aac133c312ac4fbad1381a69ab85",
+      "bytes": 20222
     },
     {
       "path": "sources.html",
-      "sha256": "deb3b911ff2848d8e2241b61275f433a881c3a1d25f71158ceda1a72eecd3529",
-      "bytes": 31378
+      "sha256": "5329447700bf39ba0c8fa830bd31a3652f8ce98835e6f50feb9641ef078b7d40",
+      "bytes": 31455
     }
   ]
 }

@@ -98,7 +98,7 @@
   .pr-news-grid, .pr-ask .sec, .pr-money .sec { display: block; }
   .pr-news-grid aside { margin-top: 1.5rem; }
   .pr-contents ul { grid-template-columns: 1fr; }
-  .pr-primary .wrap { flex-wrap: nowrap; gap: clamp(.85rem, 4vw, 1.4rem); }
+  .pr-primary .wrap { flex-wrap: wrap; gap: 0 clamp(.65rem, 3vw, 1.2rem); }
   .pr-primary a { font-size: .95rem; }
   .pr-title { max-width: 15ch; }
 }
