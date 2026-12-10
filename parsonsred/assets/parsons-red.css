@@ -37,7 +37,7 @@
   margin: .75rem 0 1.2rem; color: #3d3835; font: 500 1rem/1.45 var(--sans); max-width: 64ch;
 }
 .pr-primary { border-block: 1px solid var(--ink); }
-.pr-primary .wrap { justify-content: flex-start; column-gap: clamp(1.2rem, 4vw, 3.4rem); }
+.pr-primary .wrap { justify-content: flex-start; column-gap: clamp(.85rem, 1.8vw, 1.4rem); }
 .pr-primary a { padding: .85rem 0 .7rem; font: 720 1rem/1.3 var(--sans); border-bottom: 4px solid transparent; }
 .pr-primary a[aria-current="page"] { border-color: var(--parsons); }
 .pr-intro { max-width: 72ch; padding: clamp(1.75rem,4vw,3.5rem) 0 .4rem; }
