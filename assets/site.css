@@ -186,6 +186,18 @@ footer { background: var(--ink); color: var(--paper); padding: 34px 0 40px; font
 footer p { margin: 0 0 6px; max-width: 80ch; }
 footer a, footer a:visited { color: var(--paper); }
 footer a:hover { color: #ffffff; }
+.more-pages { display: flex; flex-wrap: wrap; gap: .35em 1em; margin: 1em 0; max-width: 62em; }
+.edition-link { display: inline-block; margin-block: .5em; }
+.mast-edition, .mast-edition:visited { display: inline-block; margin-bottom: .55em; font: 650 .85rem/1.5 var(--sans); color: white; text-decoration: underline; text-underline-offset: .18em; }
+.prior-bookmark { display: none; }
+.prior-bookmark:target { display: block; margin: 1rem 0; }
+.source-index { line-height: 1.9; }
+.ledger-wrap { max-width: 56rem; margin: 1.4rem 0 2rem; }
+.ledger { border-collapse: collapse; width: 100%; font-size: clamp(.88rem, 2.2vw, 1.06rem); }
+.ledger th, .ledger td { border-bottom: 1px solid var(--rule); padding: .55em .4em; text-align: left; }
+.ledger thead th { border-bottom: 2px solid var(--ink); }
+.ledger tbody th { font-weight: 550; }
+.ledger td:last-child { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
 footer a:focus-visible { outline-color: var(--paper); }
 
 /* Narrower screens */
@@ -200,7 +212,7 @@ footer a:focus-visible { outline-color: var(--paper); }
   .wrap { padding: 0 18px; }
   .masthead { padding: 24px 0 20px; }
   .tagline { font-size: 1.05rem; }
-  .nav .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+  .nav .wrap { display: flex; flex-wrap: wrap; gap: 0 14px; }
   .nav a, .nav a:visited { padding: 11px 0 9px; font-size: 15px; }
   .figures { grid-template-columns: 1fr; }
   .fig, .fig + .fig { padding: 18px 0 20px; border-left: 0; }
