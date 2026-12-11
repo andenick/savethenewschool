@@ -89,6 +89,11 @@
 .parsons-red .portrait img { border-top: 2px solid var(--parsons); }
 .parsons-red .table-scroll { background: #fff; border: 1px solid #817b77; }
 .parsons-red .notes { border-top-color: var(--parsons); }
+.parsons-red .sec:has(.pay-flow) {
+  --payment-ink: #a01e15;
+  --payment-stroke: #e82e21;
+  --recipient-surface: #f7f3ef;
+}
 .parsons-red footer { color: #fff; }
 .pr-footer-nav { margin: 0 0 1.2rem; }
 .pr-footer-nav a { font-weight: 650; }

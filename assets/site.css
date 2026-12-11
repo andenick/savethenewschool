@@ -258,6 +258,173 @@ main > .lede:first-child + p + p { font-weight: 700; color: var(--accent); }
 }
 .page-head h1, .sec h2, .year-group > h2 { font-weight: 800; }
 
+/* Board payments and their expandable source tables */
+.deal-face {
+  margin: 1.2rem 0 1rem;
+  border-block: 2px solid currentColor;
+  padding: 1rem 0 0;
+  font-family: var(--sans);
+}
+.deal-face figcaption {
+  font-size: 1.08rem; line-height: 1.4; margin: 0 0 .8rem;
+}
+.deal-face figcaption > strong {
+  display: block; font: 750 clamp(1.8rem, 5vw, 2.5rem)/1.1 var(--display);
+}
+.deal-face dl, .deal-face dd { margin: 0; }
+.deal-face dt { font-weight: 700; }
+.deal-fees > div {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+  gap: 1rem; border-top: 1px solid currentColor; padding: .65rem 0;
+}
+.deal-fees dd strong, .deal-rent dd strong { font-size: 1.35rem; }
+.deal-fees dd span { display: block; font-size: .98rem; }
+.deal-rent { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+.deal-rent > div { border-top: 1px solid currentColor; padding: .65rem 0; }
+.deal-notes { margin: 1rem 0 0; font-size: 1rem; }
+.deal-notes > summary { width: fit-content; cursor: pointer; font: 700 1rem/1.5 var(--sans); text-decoration: underline; }
+.deal-notes > summary:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.deal-notes > div { padding-top: 1rem; }
+.deal-table { overflow-x: auto; max-width: 100%; }
+.deal-table table { width: 100%; border-collapse: collapse; font: .95rem/1.4 var(--sans); }
+.deal-table caption { text-align: left; font-weight: 700; padding-bottom: .5rem; }
+.deal-table :is(th,td) { border-bottom: 1px solid currentColor; padding: .45rem .5rem .45rem 0; text-align: left; vertical-align: top; }
+
+/* University payments. Equal-weight arrows denote the direction of payment. */
+.sec:has(.pay-flow) {
+  --payment-ink: #b52032;
+  --payment-stroke: #b52032;
+  --recipient-surface: #f5f3ef;
+}
+.prose:has(.pay-flow) { max-width: none; }
+.prose:has(.pay-flow) > :is(p,details,h3) { max-width: var(--measure); }
+.sec:has(.pay-flow) .fn a,
+.sec:has(.pay-flow) .fn a:visited { color: #474747; text-decoration: underline; text-decoration-thickness: 1px; }
+.deal-face:has(.pay-flow), .pay-bank {
+  margin: clamp(1rem, 2vw, 1.7rem) 0;
+  border-block: 0;
+  padding: 0;
+  color: var(--ink);
+}
+.deal-face:has(.pay-flow) figcaption, .pay-bank figcaption {
+  margin: 0;
+  padding: .8rem 0 1.05rem;
+  border-top: 3px solid var(--ink);
+  font: 660 1.08rem/1.4 var(--sans);
+}
+.deal-face .pay-total, .deal-face figcaption > strong.pay-total {
+  display: block;
+  margin: 0 0 .22rem;
+  color: var(--payment-ink);
+  font: 850 clamp(2.65rem, 5.5vw, 4.6rem)/1 var(--display);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.05em;
+}
+.pay-flow {
+  display: grid;
+  grid-template-columns: minmax(0, .74fr) minmax(0, 1.15fr) minmax(0, 1.55fr);
+  align-items: center;
+  column-gap: clamp(.6rem, 1.5vw, 1.2rem);
+  position: relative;
+  padding-block: 1.05rem;
+  border-top: 1px solid #a6a39f;
+  font-family: var(--sans);
+}
+.pay-flow > * { min-width: 0; }
+.pay-payer { font: 760 clamp(1.03rem, 1.8vw, 1.35rem)/1.15 var(--display); }
+.pay-transfer { display: flex; flex-direction: column; gap: .2rem; }
+.pay-label { display: block; }
+.pay-amount {
+  display: block; color: var(--payment-ink);
+  font: 790 clamp(1.45rem, 2.6vw, 2.15rem)/1.1 var(--display);
+  font-variant-numeric: tabular-nums; letter-spacing: -.025em;
+}
+.pay-period, .pay-service { color: var(--ink); font: 550 .88rem/1.3 var(--sans); }
+.pay-shaft {
+  display: block;
+  position: relative;
+  width: calc(100% + clamp(.6rem, 1.5vw, 1.2rem) - .35rem);
+  height: 0; border-top: 3px solid var(--payment-stroke);
+  margin-block: .35rem;
+}
+.pay-shaft::after {
+  content: ""; position: absolute; inset-inline-end: -.05rem; top: -6px;
+  width: 9px; height: 9px;
+  border-block-start: 3px solid var(--payment-stroke);
+  border-inline-end: 3px solid var(--payment-stroke);
+  transform: rotate(45deg);
+}
+.pay-recipient {
+  display: flex; flex-direction: column; justify-content: center; align-self: stretch;
+  padding: .85rem 1rem; border-inline-start: 3px solid var(--ink);
+  background: var(--recipient-surface);
+}
+.pay-company {
+  display: block;
+  font: 790 clamp(1.17rem, 2.15vw, 1.7rem)/1.12 var(--display);
+  letter-spacing: -.025em;
+}
+.pay-connection { display: block; margin-top: .5rem; font: 450 .97rem/1.38 var(--sans); }
+.connection-label {
+  display: block; margin-bottom: .13rem; color: var(--muted);
+  font: 720 .76rem/1.35 var(--sans); letter-spacing: .045em; text-transform: uppercase;
+}
+.connection-text { display: inline; }
+.pay-bank .pay-amount { font-size: 1.42rem; }
+.pay-bank .pay-company { font-size: 1.24rem; }
+.pay-bank figcaption { border-top-width: 1px; }
+.pay-sr {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  padding: 0; margin: -1px; border: 0; clip-path: inset(50%); white-space: nowrap;
+}
+.lease-timeline {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;
+  margin: 1.1rem 0 1.55rem; max-width: 50rem;
+  font: 550 .98rem/1.38 var(--sans);
+}
+.lease-timeline > span {
+  position: relative; display: block; padding-top: .7rem;
+  border-top: 2px solid var(--ink);
+}
+.lease-timeline > span:first-child::after {
+  content: ""; position: absolute; inset-inline-start: 100%; top: -2px;
+  width: 1rem; border-top: 2px solid var(--ink);
+}
+.lease-timeline > span::before {
+  content: ""; position: absolute; top: -5px; inset-inline-start: 0;
+  width: .55rem; border-top: 8px solid var(--ink);
+}
+.lease-timeline > span:last-child { text-align: right; }
+.lease-timeline > span:last-child::before { inset-inline-start: auto; inset-inline-end: 0; }
+.lease-timeline :is(b,strong) { display: block; font: 790 1.26rem/1.25 var(--display); }
+@media screen and (max-width: 660px) {
+  .pay-flow { grid-template-columns: minmax(0,1fr); row-gap: .45rem; padding-block: .9rem; }
+  .pay-transfer { position: relative; padding-inline-start: 1.85rem; padding-block: .25rem; }
+  .pay-shaft {
+    position: absolute; margin: 0; width: 0; height: auto;
+    inset-inline-start: .72rem; top: 0; bottom: -.2rem;
+    border-top: 0; border-inline-start: 3px solid var(--payment-stroke);
+  }
+  .pay-shaft::after { top: auto; bottom: 0; left: -6px; transform: rotate(135deg); }
+  .pay-recipient { border-inline-start: 0; border-top: 2px solid var(--ink); padding: .65rem .8rem; }
+}
+@media print {
+  .pay-flow, .lease-timeline { break-inside: avoid; }
+  .pay-flow { column-gap: .55rem; }
+  .pay-recipient { background: white; }
+  .pay-shaft, .pay-shaft::after { border-color: currentColor; }
+}
+@media (max-width: 500px) {
+  .deal-fees > div, .deal-rent { grid-template-columns: 1fr; gap: .1rem; }
+}
+@media print {
+  .deal-face { break-inside: avoid; }
+  .deal-notes::details-content { display:block; content-visibility:visible; }
+  .deal-notes > summary { display:none; }
+  .deal-table { overflow:visible; }
+  .deal-notes a, .notes a { overflow-wrap:anywhere; }
+}
+
 /* Officer portraits (v3.4, front page only) */
 .portraits { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin: 26px 0 30px; }
 .portrait { margin: 0; }
