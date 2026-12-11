@@ -1,0 +1,11 @@
+record_id,period,measure,amount_usd,source_url
+T301-01,Starting January 2021,Annual leasehold installment through 2069,4750000,https://www.dasny.org/sites/default/files/inline-files/The%20New%20School%20Revenue%20Bonds%2C%20Series%202022A%20%28Tax-Exempt%29%20and%202022B%20%28Federally%20Taxable%29.pdf#page=118
+T301-02,Through 2069,"Base annual common charge, subject to increases",4750000,https://www.dasny.org/sites/default/files/inline-files/The%20New%20School%20Revenue%20Bonds%2C%20Series%202022A%20%28Tax-Exempt%29%20and%202022B%20%28Federally%20Taxable%29.pdf#page=118
+T301-03,June 30 2020,"Construction costs recorded on the university balance sheet, approximate",55000000,https://www.dasny.org/sites/default/files/inline-files/The%20New%20School%20Revenue%20Bonds%2C%20Series%202022A%20%28Tax-Exempt%29%20and%202022B%20%28Federally%20Taxable%29.pdf#page=118
+T301-04,February 2020,Consideration in the city deed index,65392293.04,https://data.cityofnewyork.us/resource/bnx9-e6tj.json?document_id=2020021101104001
+T301-05,April 2020,Recorded mortgage of the two owner companies,84562735.67,https://data.cityofnewyork.us/resource/bnx9-e6tj.json?$where=document_id%3D%272020042700679002%27
+T301-06,April 2020,City index amount on separate agreement naming the university,0,https://data.cityofnewyork.us/resource/bnx9-e6tj.json?document_id=2020042700679012
+T301-07,FY2024,"Rental payments to a trustee affiliate, property unspecified",9500000,https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202541359349304204_public.xml
+T301-08,FY2025,"Rental payments to a trustee affiliate, property unspecified",9880250,https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202611359349307671_public.xml
+T301-09,April 2026,"Spokesperson estimate in the student newspaper, annual payment",10300000,https://www.newschoolfreepress.com/2026/04/15/an-investigation-into-301-residence-hall/
+T301-10,2020 to 2069,"Spokesperson estimate in the student newspaper, lifetime cost",500000000,https://www.newschoolfreepress.com/2026/04/15/an-investigation-into-301-residence-hall/

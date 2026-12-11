@@ -1,0 +1,115 @@
+/* The New School Brand Guidelines, section 2:1, screen breakdown 232/46/33.
+   Use the bright swatch for graphic marks. Darker ink carries small text. */
+.parsons-red {
+  --paper: #fff;
+  --paper-2: #f6f3f0;
+  --ink: #181716;
+  --muted: #4f4b47;
+  --rule: #b5aea7;
+  --parsons: #e82e21;
+  --accent: #a01e15;
+  --visited: #78372f;
+  --red: var(--parsons);
+  background: white;
+  color: var(--ink);
+}
+.parsons-red .wrap { max-width: 1140px; padding-inline: clamp(1rem, 4vw, 3rem); }
+.pr-mast { border-top: .7rem solid var(--parsons); }
+.pr-mastline, .pr-primary .wrap, .pr-footer-nav, .pr-recover {
+  display: flex; align-items: baseline; gap: .6rem 1.75rem; flex-wrap: wrap;
+}
+.pr-mastline {
+  justify-content: space-between; padding: .85rem 0 .7rem;
+  border-bottom: 1px solid var(--ink); font: 650 .84rem/1.3 var(--sans);
+}
+.pr-mastline a, .pr-primary a, .pr-title a { color: var(--ink); text-decoration: none; }
+.pr-mastline a:first-child { display: inline-flex; align-items: center; gap: .6rem; }
+.pr-mastline a:first-child::before {
+  content: ""; display: inline-block; width: .78rem; height: .78rem; background: var(--parsons);
+}
+.pr-mastline a:hover, .pr-title a:hover, .pr-primary a:hover { text-decoration: underline; }
+.pr-title {
+  margin: .23em 0 .09em; font: 900 clamp(2.75rem, 6.6vw, 4.9rem)/.99 var(--display);
+  letter-spacing: -.06em; font-stretch: 105%;
+}
+.parsons-red:not(.pr-index) .pr-title { font-size: clamp(2.25rem,5vw,3.8rem); }
+.pr-mast .tagline {
+  margin: .75rem 0 1.2rem; color: #3d3835; font: 500 1rem/1.45 var(--sans); max-width: 64ch;
+}
+.pr-primary { border-block: 1px solid var(--ink); }
+.pr-primary .wrap { justify-content: flex-start; column-gap: clamp(.85rem, 1.8vw, 1.4rem); }
+.pr-primary a { padding: .85rem 0 .7rem; font: 720 1rem/1.3 var(--sans); border-bottom: 4px solid transparent; }
+.pr-primary a[aria-current="page"] { border-color: var(--parsons); }
+.pr-intro { max-width: 72ch; padding: clamp(1.75rem,4vw,3.5rem) 0 .4rem; }
+.pr-intro .lede, .pr-intro p:first-child {
+  font: 720 clamp(1.6rem,3vw,2.5rem)/1.13 var(--display);
+  letter-spacing: -.025em; margin: 0 0 .6em;
+}
+.pr-intro p { margin: .4rem 0; font-size: 1.1rem; line-height: 1.52; }
+.pr-news-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 2.2rem; margin: 2rem 0; align-items: start; }
+.pr-news-grid .sec.split { display: block; border-top: 5px solid var(--parsons); padding-top: 1rem; margin: 0; }
+.pr-news-grid .sec h2 { margin-bottom: .9rem; }
+.pr-news-grid .prose ul { list-style: none; padding: 0; }
+.pr-news-grid .prose li { padding: .65rem 0 .8rem; margin: 0; border-top: 1px solid #cecac7; }
+.pr-news-grid .prose li strong:first-child {
+  display: block; color: var(--accent); letter-spacing: .015em; font: 720 .88rem/1.4 var(--sans);
+}
+.pr-borrowing { margin: 0; background: #f7f5f1; padding: clamp(1rem,2.4vw,1.7rem); border-top: 5px solid var(--ink); }
+.pr-borrowing figcaption { max-width: 19ch; font: 760 clamp(1.35rem,2.3vw,2rem)/1.1 var(--display); letter-spacing: -.025em; }
+.pr-borrowing dl { margin: 1.6rem 0 1.2rem; }
+.pr-observation { margin-bottom: .85rem; }
+.pr-observation dt { font: 680 .86rem/1.1 var(--sans); }
+.pr-observation dd { display: flex; align-items: center; gap: .5rem; margin: .3rem 0 0; }
+.pr-observation strong { min-width: 4.1rem; text-align: right; font: 760 1.1rem/1.2 var(--display); font-variant-numeric: tabular-nums; }
+.pr-bar-track { flex: 1; border-left: 1px solid var(--ink); height: .85rem; background: #ddd8d1; }
+.pr-bar-track i { display: block; height: 100%; background: #55514f; }
+.pr-observation:last-child i { background: var(--parsons); }
+.pr-source { font: 650 .88rem/1.4 var(--sans); }
+.pr-teaching-link, .pr-teaching-link:visited {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+  padding: 1rem .1rem; border-bottom: 2px solid var(--ink); color: var(--ink);
+  text-decoration: none; font: 720 1.2rem/1.2 var(--display);
+}
+.pr-teaching-link:hover { color: var(--accent); text-decoration: underline; }
+.pr-teaching-link span { color: var(--accent); }
+.parsons-red .page-head::before { height: 6px; width: 3rem; margin-top: 2.5rem; background: var(--parsons); }
+.parsons-red .page-head h1 { letter-spacing: -.045em; font-size: clamp(2.4rem,5vw,4rem); }
+.parsons-red .sec { border-top-width: 1px; margin-top: clamp(2.1rem,4vw,3.8rem); }
+.parsons-red .sec h2 { font-size: clamp(1.55rem,3.1vw,2.3rem); letter-spacing: -.03em; }
+.parsons-red .sec.split { grid-template-columns: minmax(0,4fr) minmax(0,8fr); gap: 2rem; }
+.pr-contents { border-top: 4px solid var(--ink); padding: .8rem 0 1rem; margin-top: 2rem; }
+.pr-contents p { font: 750 .9rem/1.3 var(--sans); margin: 0 0 .6rem; }
+.pr-contents ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .55rem 1.5rem; list-style: none; padding: 0; margin: 0; }
+.pr-contents a { font: 650 1rem/1.35 var(--sans); }
+.pr-ask .sec, .pr-money .sec { display: grid; grid-template-columns: minmax(12rem, .8fr) minmax(0,1.8fr); gap: 0 3rem; }
+.pr-ask .sec > :not(h2), .pr-money .sec > :not(h2) { grid-column: 2; min-width: 0; }
+.pr-money .sec > .wide, .pr-money .sec:has(.chart) > .wide { grid-column: 1/-1; }
+.pr-money .sec:has(.chart) { display: block; }
+.parsons-red .chart, .parsons-red .figures { border-top-color: var(--parsons); }
+.parsons-red .portrait img { border-top: 2px solid var(--parsons); }
+.parsons-red .table-scroll { background: #fff; border: 1px solid #817b77; }
+.parsons-red .notes { border-top-color: var(--parsons); }
+.parsons-red .sec:has(.pay-flow) {
+  --payment-ink: #a01e15;
+  --payment-stroke: #e82e21;
+  --recipient-surface: #f7f3ef;
+}
+.parsons-red footer { color: #fff; }
+.pr-footer-nav { margin: 0 0 1.2rem; }
+.pr-footer-nav a { font-weight: 650; }
+.parsons-red a:focus-visible, .parsons-red button:focus-visible { outline: 3px solid #07559b; outline-offset: 3px; }
+.parsons-red footer a:focus-visible { outline-color: white; }
+@media (max-width: 760px) {
+  .pr-news-grid, .pr-ask .sec, .pr-money .sec { display: block; }
+  .pr-news-grid aside { margin-top: 1.5rem; }
+  .pr-contents ul { grid-template-columns: 1fr; }
+  .pr-primary .wrap { flex-wrap: wrap; gap: 0 clamp(.65rem, 3vw, 1.2rem); }
+  .pr-primary a { font-size: .95rem; }
+  .pr-title { max-width: 15ch; }
+}
+@media print {
+  .pr-mastline, .pr-primary, .pr-contents, .pr-footer-nav, .pr-teaching-link { display: none; }
+  .pr-news-grid, .pr-ask .sec, .pr-money .sec { display: block; }
+  .pr-borrowing { break-inside: avoid; }
+  .parsons-red footer { color: #000; }
+}
