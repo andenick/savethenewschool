@@ -1,0 +1,14 @@
+record_id,period,measure,amount_usd,source_url
+TUC-D10,FY2010,Payment to trustee-owned development firm,3649147,https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201121319349301342_public.xml
+TUC-T10,FY2010,Payment to construction manager owned by trustee's family member,490043,https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201121319349301342_public.xml
+TUC-D11,FY2011,Payment to trustee-owned development firm,1809067,https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201221369349304472_public.xml
+TUC-T11,FY2011,Payment to construction manager owned by trustee's family member,551221,https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201221369349304472_public.xml
+TUC-D12,FY2012,Payment to trustee-owned development firm,1318518,https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201331349349305503_public.xml
+TUC-T12,FY2012,Payment to construction manager owned by trustee's family member,913395,https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201331349349305503_public.xml
+TUC-D13,FY2013,Payment to trustee-owned development firm,1167312,https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201421339349302547_public.xml
+TUC-T13,FY2013,Payment to construction manager owned by trustee's family member,163198,https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201421339349302547_public.xml
+TUC-D14,FY2014,Payment to trustee-owned development firm,1232736,https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201541349349307234_public.xml
+TUC-T14,FY2014,Payment to construction manager owned by trustee's family member,725329,https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201541349349307234_public.xml
+TUC-U15a,FY2015,"Schedule L amount, firm unspecified",2845726,https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201601169349301400_public.xml
+TUC-U15b,FY2015,"Schedule L amount, firm unspecified",751880,https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201601169349301400_public.xml
+TUW-11,FY2011,Separate underwriting fee to bank employing trustee,730924,https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201221369349304472_public.xml
