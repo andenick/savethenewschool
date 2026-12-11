@@ -438,3 +438,9 @@ main > .lede:first-child + p + p { font-weight: 700; color: var(--accent); }
   .portrait figcaption { font-size: 13px; }
   .portrait-credit { font-size: 11px; }
 }
+
+/* Share the prose measure with introductory paragraphs outside a section. */
+main.wrap > p:not([class]) { max-width: var(--measure); }
+.chron-tools { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 1.5rem; row-gap: .35rem; margin-block: .8rem 1rem; }
+.chron-tools .year-nav, .chron-meta { margin: 0; }
+.chron-meta { font: 600 .9rem/1.5 var(--sans); color: var(--muted); }
