@@ -22,7 +22,7 @@
     Array.prototype.forEach.call(buttons, function (b) {
       b.setAttribute('aria-pressed', b.getAttribute('data-topic') === topic ? 'true' : 'false');
     });
-    count.textContent = topic === 'all' ? total + ' entries, newest first.' : shown + ' of ' + total + ' entries shown.';
+    count.textContent = topic === 'all' ? total + ' entries' : shown + ' of ' + total + ' entries';
   }
   Array.prototype.forEach.call(buttons, function (b) {
     b.addEventListener('click', function () { apply(b.getAttribute('data-topic')); });
