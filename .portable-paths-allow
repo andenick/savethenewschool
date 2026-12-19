@@ -1,0 +1,139 @@
+# Recorded exemptions (Portable Paths Standard). This site is about one institution, so its name, abbreviation and
+# the public people named in its history and news pages are public. Patterns limit each entry to those terms.
+# The old* and parsonsred folders hold earlier published copies of the same pages: same reason throughout.
+
+[[allow]]
+path = "404.html"
+pattern = '(?i)[n]ew [s]chool|[n]ssr|[D]wight|[R]obert|[S]haikh|[W]underlich|[A]rthur|[G]erhard'
+class = "private-name"
+reason = "Public-subject page of this site: the site's own subject institution and its abbreviation, plus public persons and unrelated personal names appearing in the history, news and sources text. All public in this repository."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "ask.html"
+pattern = '(?i)[n]ew [s]chool|[n]ssr|[D]wight|[R]obert|[S]haikh|[W]underlich|[A]rthur|[G]erhard'
+class = "private-name"
+reason = "Public-subject page of this site: the site's own subject institution and its abbreviation, plus public persons and unrelated personal names appearing in the history, news and sources text. All public in this repository."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "board-deals.html"
+pattern = '(?i)[n]ew [s]chool|[n]ssr|[D]wight|[R]obert|[S]haikh|[W]underlich|[A]rthur|[G]erhard'
+class = "private-name"
+reason = "Public-subject page of this site: the site's own subject institution and its abbreviation, plus public persons and unrelated personal names appearing in the history, news and sources text. All public in this repository."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "briefs.html"
+pattern = '(?i)[n]ew [s]chool|[n]ssr|[D]wight|[R]obert|[S]haikh|[W]underlich|[A]rthur|[G]erhard'
+class = "private-name"
+reason = "Public-subject page of this site: the site's own subject institution and its abbreviation, plus public persons and unrelated personal names appearing in the history, news and sources text. All public in this repository."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "chronology.html"
+pattern = '(?i)[n]ew [s]chool|[n]ssr|[D]wight|[R]obert|[S]haikh|[W]underlich|[A]rthur|[G]erhard'
+class = "private-name"
+reason = "Public-subject page of this site: the site's own subject institution and its abbreviation, plus public persons and unrelated personal names appearing in the history, news and sources text. All public in this repository."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "history.html"
+pattern = '(?i)[n]ew [s]chool|[n]ssr|[D]wight|[R]obert|[S]haikh|[W]underlich|[A]rthur|[G]erhard'
+class = "private-name"
+reason = "Public-subject page of this site: the site's own subject institution and its abbreviation, plus public persons and unrelated personal names appearing in the history, news and sources text. All public in this repository."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "index.html"
+pattern = '(?i)[n]ew [s]chool|[n]ssr|[D]wight|[R]obert|[S]haikh|[W]underlich|[A]rthur|[G]erhard'
+class = "private-name"
+reason = "Public-subject page of this site: the site's own subject institution and its abbreviation, plus public persons and unrelated personal names appearing in the history, news and sources text. All public in this repository."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "money.html"
+pattern = '(?i)[n]ew [s]chool|[n]ssr|[D]wight|[R]obert|[S]haikh|[W]underlich|[A]rthur|[G]erhard'
+class = "private-name"
+reason = "Public-subject page of this site: the site's own subject institution and its abbreviation, plus public persons and unrelated personal names appearing in the history, news and sources text. All public in this repository."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "one-university.html"
+pattern = '(?i)[n]ew [s]chool|[n]ssr|[D]wight|[R]obert|[S]haikh|[W]underlich|[A]rthur|[G]erhard'
+class = "private-name"
+reason = "Public-subject page of this site: the site's own subject institution and its abbreviation, plus public persons and unrelated personal names appearing in the history, news and sources text. All public in this repository."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "social-sciences.html"
+pattern = '(?i)[n]ew [s]chool|[n]ssr|[D]wight|[R]obert|[S]haikh|[W]underlich|[A]rthur|[G]erhard'
+class = "private-name"
+reason = "Public-subject page of this site: the site's own subject institution and its abbreviation, plus public persons and unrelated personal names appearing in the history, news and sources text. All public in this repository."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "sources.html"
+pattern = '(?i)[n]ew [s]chool|[n]ssr|[D]wight|[R]obert|[S]haikh|[W]underlich|[A]rthur|[G]erhard'
+class = "private-name"
+reason = "Public-subject page of this site: the site's own subject institution and its abbreviation, plus public persons and unrelated personal names appearing in the history, news and sources text. All public in this repository."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "assets/site.css"
+pattern = '(?i)[n]ew [s]chool|[n]ssr|[D]wight|[R]obert|[S]haikh|[W]underlich|[A]rthur|[G]erhard'
+class = "private-name"
+reason = "Public-subject page of this site: the site's own subject institution and its abbreviation, plus public persons and unrelated personal names appearing in the history, news and sources text. All public in this repository."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "assets/data/long_term_debt.csv"
+pattern = '(?i)[n]ew [s]chool|[n]ssr|[D]wight|[R]obert|[S]haikh|[W]underlich|[A]rthur|[G]erhard'
+class = "private-name"
+reason = "Public-subject page of this site: the site's own subject institution and its abbreviation, plus public persons and unrelated personal names appearing in the history, news and sources text. All public in this repository."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "assets/board-print.js"
+pattern = '(?i)[n]ew [s]chool|[n]ssr|[D]wight|[R]obert|[S]haikh|[W]underlich|[A]rthur|[G]erhard'
+class = "private-name"
+reason = "Public-subject page of this site: the site's own subject institution and its abbreviation, plus public persons and unrelated personal names appearing in the history, news and sources text. All public in this repository."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "assets/chronology.js"
+pattern = '(?i)[n]ew [s]chool|[n]ssr|[D]wight|[R]obert|[S]haikh|[W]underlich|[A]rthur|[G]erhard'
+class = "private-name"
+reason = "Public-subject page of this site: the site's own subject institution and its abbreviation, plus public persons and unrelated personal names appearing in the history, news and sources text. All public in this repository."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "parsonsred/*"
+pattern = '(?i)[n]ew [s]chool|[n]ssr|[D]wight|[R]obert|[S]haikh|[W]underlich|[A]rthur|[G]erhard'
+class = "private-name"
+reason = "Public-subject page of this site: the site's own subject institution and its abbreviation, plus public persons and unrelated personal names appearing in the history, news and sources text. All public in this repository."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "old*"
+pattern = '(?i)[n]ew [s]chool|[n]ssr|[D]wight|[R]obert|[S]haikh|[W]underlich|[A]rthur|[G]erhard'
+class = "private-name"
+reason = "Public-subject page of this site: the site's own subject institution and its abbreviation, plus public persons and unrelated personal names appearing in the history, news and sources text. All public in this repository."
+owner = "repository-maintainer"
+review_by = 2027-06-30
