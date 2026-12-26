@@ -19,6 +19,11 @@
     Array.prototype.forEach.call(document.querySelectorAll('.year-group'), function (y) {
       y.hidden = !y.querySelector('.entry:not([hidden])');
     });
+    // Jump links must point to years still shown by the topic filter.
+    Array.prototype.forEach.call(document.querySelectorAll('.year-nav a[href^="#y"]'), function (link) {
+      var group = document.getElementById(link.hash.slice(1));
+      link.hidden = !group || group.hidden;
+    });
     Array.prototype.forEach.call(buttons, function (b) {
       b.setAttribute('aria-pressed', b.getAttribute('data-topic') === topic ? 'true' : 'false');
     });
