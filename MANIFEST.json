@@ -22,8 +22,8 @@
     },
     {
       "path": "assets/chronology.js",
-      "sha256": "9faa14313646ec4772b679dcc33d98aa8204da06ef6760578913385bf6bd76dc",
-      "bytes": 1596
+      "sha256": "083f3120eff1949c11bc28077cddbff6e72cdb8842862f19dc55168e6f5103cc",
+      "bytes": 2109
     },
     {
       "path": "assets/data/board-deals/301-first-avenue.csv",
@@ -1847,8 +1847,8 @@
     },
     {
       "path": "parsonsred/assets/chronology.js",
-      "sha256": "9faa14313646ec4772b679dcc33d98aa8204da06ef6760578913385bf6bd76dc",
-      "bytes": 1596
+      "sha256": "083f3120eff1949c11bc28077cddbff6e72cdb8842862f19dc55168e6f5103cc",
+      "bytes": 2109
     },
     {
       "path": "parsonsred/assets/data/board-deals/301-first-avenue.csv",

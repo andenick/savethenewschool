@@ -6,6 +6,18 @@
   var entries = document.querySelectorAll('.entry');
   var count = document.getElementById('chron-count');
   var total = entries.length;
+  // Keep the active year reachable by keyboard without adding extra tab stops.
+  Array.prototype.forEach.call(document.querySelectorAll('.year-group'), function (group) {
+    group.tabIndex = -1;
+  });
+  function focusYear() {
+    var group = document.getElementById(window.location.hash.slice(1));
+    if (!group || !group.classList.contains('year-group')) { return; }
+    if (group.hidden) { apply('all'); }
+    group.focus();
+  }
+  window.addEventListener('hashchange', focusYear);
+  focusYear();
   function apply(topic) {
     var shown = 0;
     Array.prototype.forEach.call(entries, function (e) {
